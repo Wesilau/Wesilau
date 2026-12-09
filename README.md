@@ -14,11 +14,18 @@
 
 STILL WORKING ON IT.
   
-  ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=Wesilau&theme=rose&show_icons=true)
+ <a href="https://wakatime.com/@alan">
+    <picture>
+      <source
+        srcset="https://github-stats-extended.vercel.app/api/wakatime?username=alan&langs_count=6&theme=dark_github"
+        media="(prefers-color-scheme: dark)"
+      />
+      <img src="https://github-stats-extended.vercel.app/api/wakatime?username=alan&langs_count=6&theme=light_github" alt="Alan's WakaTime stats" />
+    </picture>
+  </a>
   
 
-
-
+<!-- 
 ### Some Works<img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">
 <div align=center>
   
@@ -36,3 +43,4 @@ STILL WORKING ON IT.
 </picture>
   
 </div>
+-->
