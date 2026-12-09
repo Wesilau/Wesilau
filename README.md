@@ -23,6 +23,7 @@ STILL WORKING ON IT.
   <img align="right" height="115" src="https://github-readme-stats.vercel.app/api/pin?username=Wesilau&repo=UMETRIP&theme=rose">
 
 </div>
+-->
 
 <div align=center>
   
@@ -33,4 +34,4 @@ STILL WORKING ON IT.
 </picture>
   
 </div>
--->
+
