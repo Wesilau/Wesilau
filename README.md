@@ -13,17 +13,7 @@
 我正在努力学习......
 
 STILL WORKING ON IT.
-  
- <a href="https://wakatime.com/@alan">
-    <picture>
-      <source
-        srcset="https://github-stats-extended.vercel.app/api/wakatime?username=alan&langs_count=6&theme=dark_github"
-        media="(prefers-color-scheme: dark)"
-      />
-      <img src="https://github-stats-extended.vercel.app/api/wakatime?username=alan&langs_count=6&theme=light_github" alt="Alan's WakaTime stats" />
-    </picture>
-  </a>
-  
+
 
 <!-- 
 ### Some Works<img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">
